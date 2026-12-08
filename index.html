@@ -7,18 +7,18 @@
 <meta name="robots" content="noindex"><meta name="description" content="Sítios para visitar em Viena em dezembro: mercados de Natal, cafés, museus, miradouros e passeios. Desliza para a direita no que queres fazer, para a esquerda no que dispensas, e planeiem os dias juntos.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Figtree:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE: warm, playful, a winter night out in Vienna
    IDEA: a stack of postcards you deal through, plus a hand-drawn city map
    PICTURE: the card itself — a coloured scene with a big icon and a tiny locator map
-   COLOUR and TYPE: mulled-wine burgundy ground, paper cards, candle gold; Fraunces + Manrope
+   COLOUR and TYPE: mulled-wine burgundy ground, paper cards, candle gold; Fraunces + Figtree
    LAYOUT: one phone screen: header, card stack, three round buttons, bottom tabs */
 :root{--wine:#3a0c19;--paper:#fff8ef;--ink:#2b1017;--mute:#7a5a60;--gold:#f2b84b;--land:#f3eadb;--park:#d6e2c0;--water:#9ac3d6;--old:#ecd5c0;--ring:#b2655f;color-scheme:dark}
 :root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
-body{margin:0;background:radial-gradient(130% 70% at 50% 0%,#621a2d,var(--wine) 55%,#22060e);color:#fbeee6;font:16px/1.5 Manrope,system-ui,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:radial-gradient(130% 70% at 50% 0%,#621a2d,var(--wine) 55%,#22060e);color:#fbeee6;font:16px/1.5 Figtree,system-ui,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
 body::before{content:"";position:fixed;inset:-100px 0 0;pointer-events:none;opacity:.5;background-image:radial-gradient(2px 2px at 20px 30px,#fff8,transparent),radial-gradient(1.5px 1.5px at 90px 80px,#fff6,transparent),radial-gradient(2px 2px at 150px 20px,#fff5,transparent),radial-gradient(1px 1px at 60px 140px,#fff8,transparent);background-size:180px 160px;animation:snow 14s linear infinite}
 @keyframes snow{to{transform:translateY(160px)}}
 .app{height:100dvh;display:flex;flex-direction:column;max-width:520px;margin:auto;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);position:relative}
@@ -64,9 +64,9 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .back .cat{position:static;display:inline-flex;background:color-mix(in srgb,var(--cc) 12%,#fff);margin-bottom:12px}
 .back p.d{font-size:16px;line-height:1.55;margin:10px 0 14px}
 .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:14px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:0 16px;border-radius:99px;border:0;font:700 15px Manrope,sans-serif;text-decoration:none;cursor:pointer;background:var(--ink);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:0 16px;border-radius:99px;border:0;font:700 15px Figtree,sans-serif;text-decoration:none;cursor:pointer;background:var(--ink);color:#fff}
 .btn.alt{background:color-mix(in srgb,var(--cc,#3a0c19) 12%,#fff);color:var(--ink)}
-.stamp{position:absolute;top:30px;z-index:5;font:800 24px/1 Manrope,sans-serif;padding:6px 12px;border:4px solid;border-radius:10px;opacity:0;pointer-events:none;background:#fffd}
+.stamp{position:absolute;top:30px;z-index:5;font:800 24px/1 Figtree,sans-serif;padding:6px 12px;border:4px solid;border-radius:10px;opacity:0;pointer-events:none;background:#fffd}
 .stamp.yes{left:22px;color:#1d7a4f;transform:rotate(-14deg);opacity:var(--yes,0)}
 .stamp.no{right:22px;color:#b3263e;transform:rotate(14deg);opacity:var(--no,0)}
 .done{position:absolute;inset:0 0 28px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px;padding:20px}
@@ -87,7 +87,7 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 #v-map{padding:12px 0 0}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:0 18px 10px;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
-.chip{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 13px;border-radius:99px;border:1px solid #ffffff38;background:transparent;color:#fbeee6;font:700 14px Manrope,sans-serif;cursor:pointer}
+.chip{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 13px;border-radius:99px;border:1px solid #ffffff38;background:transparent;color:#fbeee6;font:700 14px Figtree,sans-serif;cursor:pointer}
 .chip.on{background:#fff;color:var(--ink);border-color:#fff}
 .chip i{width:10px;height:10px;border-radius:50%;background:var(--cc)}
 .mapbox{flex:1;position:relative;margin:0 12px 10px;border-radius:22px;overflow:hidden;background:var(--land);box-shadow:0 14px 34px #0006}
@@ -95,7 +95,7 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .mk{cursor:pointer}.mk .ring{display:none}.mk.y .ring{display:block}.mk.n{opacity:.4}.mk.hide{display:none}
 .mk.sel circle.base{stroke:#2b1017;stroke-width:3}
 .zoom{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:6px}
-.zoom button{min-height:36px;padding:0 12px;border:0;border-radius:12px;background:#fff;color:var(--ink);font:700 13px Manrope,sans-serif;box-shadow:0 4px 10px #0002;cursor:pointer}
+.zoom button{min-height:36px;padding:0 12px;border:0;border-radius:12px;background:#fff;color:var(--ink);font:700 13px Figtree,sans-serif;box-shadow:0 4px 10px #0002;cursor:pointer}
 .sheet{position:absolute;left:8px;right:8px;bottom:8px;background:var(--paper);color:var(--ink);border-radius:20px;padding:16px 18px 14px;box-shadow:0 -6px 30px #0004;transform:translateY(120%);transition:transform .35s cubic-bezier(.2,.8,.2,1);max-height:72%;overflow:auto}
 .sheet.open{transform:none}
 .sheet h3{font:700 22px/1.1 Fraunces,serif;margin:8px 0 6px}
@@ -118,7 +118,7 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .toast{position:fixed;left:50%;top:calc(env(safe-area-inset-top) + 74px);transform:translate(-50%,20px);opacity:0;background:#fff;color:var(--ink);font-weight:700;padding:10px 16px;border-radius:99px;transition:.3s;pointer-events:none;z-index:50}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 nav{display:flex;justify-content:space-around;padding:6px 10px 8px;border-top:1px solid #ffffff1a}
-nav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;min-height:52px;border:0;background:none;color:#d9b3bb;font:700 12px Manrope,sans-serif;cursor:pointer;position:relative}
+nav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;min-height:52px;border:0;background:none;color:#d9b3bb;font:700 12px Figtree,sans-serif;cursor:pointer;position:relative}
 nav button.on{color:var(--gold)}
 nav svg.i{width:24px;height:24px}
 nav em{position:absolute;top:2px;left:calc(50% + 6px);font-style:normal;background:var(--gold);color:var(--wine);border-radius:99px;font-size:11px;padding:0 6px;min-width:18px}
@@ -129,7 +129,7 @@ nav em{position:absolute;top:2px;left:calc(50% + 6px);font-style:normal;backgrou
 .intro p{margin:0 0 10px;color:#efd3d9;font-size:17px}
 .who{display:grid;gap:10px;margin-top:18px}
 .who button{min-height:58px;border:0;border-radius:18px;background:var(--paper);color:var(--ink);font:700 19px Fraunces,serif;display:flex;align-items:center;justify-content:space-between;padding:0 20px;cursor:pointer}
-.who button small{font:600 13px Manrope,sans-serif;color:var(--mute)}
+.who button small{font:600 13px Figtree,sans-serif;color:var(--mute)}
 .who button:active{transform:scale(.98)}
 .intro .ic{display:flex;gap:10px;color:var(--gold)}.intro .ic svg{width:30px;height:30px}
 #me{background:none;border:0;color:var(--gold);font:inherit;font-weight:800;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
@@ -139,19 +139,19 @@ nav em{position:absolute;top:2px;left:calc(50% + 6px);font-style:normal;backgrou
 .ppl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0 6px}
 .pc{background:#ffffff14;border-radius:16px;padding:12px 6px;text-align:center}
 .pc b{display:block;font-size:15px;margin-top:4px}.pc small{color:#e8c8cf;font-size:12px}
-.av{display:inline-grid;place-items:center;flex:none;width:28px;height:28px;border-radius:50%;background:var(--pc);color:#2b1017;font:800 13px Manrope,sans-serif;border:2px solid var(--paper)}
+.av{display:inline-grid;place-items:center;flex:none;width:28px;height:28px;border-radius:50%;background:var(--pc);color:#2b1017;font:800 13px Figtree,sans-serif;border:2px solid var(--paper)}
 .pc .av{width:42px;height:42px;font-size:18px}
 .avs{display:flex}.avs .av{width:26px;height:26px;font-size:11px;margin-left:-7px}.avs .av:first-child{margin-left:0}
 .gh{font:700 19px/1.2 Fraunces,serif;margin:22px 0 8px}
 .days{display:flex;gap:5px;margin-top:6px;align-items:center;font-size:12px;color:var(--mute)}
-.row .dchip{width:34px;height:34px;border-radius:10px;border:1px solid #0000001f;background:#fff;color:var(--ink);font:700 13px Manrope,sans-serif;display:grid;place-items:center}
+.row .dchip{width:34px;height:34px;border-radius:10px;border:1px solid #0000001f;background:#fff;color:var(--ink);font:700 13px Figtree,sans-serif;display:grid;place-items:center}
 .row .dchip.on{background:var(--gold);border-color:var(--gold)}
 .dayc{background:var(--paper);color:var(--ink);border-radius:16px;padding:12px 16px;margin-bottom:8px}
 .dayc h3{font:700 18px Fraunces,serif;margin:0 0 6px;display:flex;justify-content:space-between;align-items:center;gap:8px}
-.dayc h3 a{font:700 13px Manrope,sans-serif;color:var(--wine);white-space:nowrap}
+.dayc h3 a{font:700 13px Figtree,sans-serif;color:var(--wine);white-space:nowrap}
 .dayc ol{margin:0;padding-left:20px}.dayc li{font-size:15px;line-height:1.5}
 .fr{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:#a8323f;margin:8px 0 0}.fr svg{width:15px;height:15px;fill:#a8323f;stroke:none}
-.codebox{width:100%;min-height:46px;font:16px Manrope,sans-serif;border-radius:12px;border:0;padding:10px 12px;background:var(--paper);color:var(--ink)}
+.codebox{width:100%;min-height:46px;font:16px Figtree,sans-serif;border-radius:12px;border:0;padding:10px 12px;background:var(--paper);color:var(--ink)}
 .who button.watch{background:#ffffff1a;color:#fbeee6}.who button.watch small{color:#e8c8cf}
 button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @media(max-height:640px){.big{width:min(34%,110px)}.face h2{font-size:22px}.hook{font-size:15px}h1{font-size:24px}}
@@ -163,7 +163,7 @@ header{display:block;padding:12px 18px 0}
 .ht{display:flex;align-items:center;justify-content:space-between;gap:12px}
 h1{font-size:26px}
 #sub{display:flex;align-items:center;gap:10px;margin:8px 0 0;font-size:14px;color:#ecd1d6}
-#me{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:3px 12px 3px 4px;border-radius:99px;background:#ffffff1f;color:#fff;font:800 15px Manrope,sans-serif;text-decoration:none}
+#me{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:3px 12px 3px 4px;border-radius:99px;background:#ffffff1f;color:#fff;font:800 15px Figtree,sans-serif;text-decoration:none}
 #me .av{width:28px;height:28px;font-size:13px;border-width:0}
 #me span{opacity:.7;font-size:11px}
 .score{padding:6px 12px;font-size:16px}
@@ -225,12 +225,34 @@ nav em{top:0;left:calc(50% + 10px)}
 .who button small{font-size:14px}
 .toast{top:calc(env(safe-area-inset-top) + 96px);font-size:16px}
 @media(max-height:700px){.art{min-height:170px}.art h2.t{font-size:24px}.hook{font-size:16px}.rb.big2{width:58px;height:58px}#undo{width:44px;height:44px}.ctrl{padding:4px 0 6px}.intro p{font-size:16px}.steps{font-size:15px}}
+
+/* ---- readable for every age: contrast, language + text size ---- */
+:root{--mute:#5e434a}
+#sub,header p,.note,.pc small,.cb span,.done p,.empty,.steps,.intro p{color:#f6e6ea}
+nav button{color:#ecd3d9}
+.chip{border-color:#ffffff66}
+.cr{font-size:13px}
+h1{font-weight:700}
+.opts{display:flex;align-items:center;gap:8px}
+.lang{display:flex;background:#ffffff1f;border-radius:99px;padding:3px}
+.lang button,.aa{min-height:36px;min-width:42px;border:0;border-radius:99px;background:transparent;color:#fff;font:800 14px Figtree,sans-serif;cursor:pointer;padding:0 10px}
+.lang button.on{background:#fff;color:var(--ink)}
+.aa{background:#ffffff1f;font:700 16px Fraunces,serif;min-width:44px;min-height:42px}
+.aa.on{background:var(--gold);color:var(--wine)}
+.introopts{position:absolute;top:max(18px,env(safe-area-inset-top));right:18px;z-index:2}
+html.lg body{font-size:19px}
+.lg .hook{font-size:20px}.lg .art h2.t{font-size:31px}.lg .back p.d,.lg .sheet p{font-size:19px}.lg .back h2{font-size:28px}
+.lg .meta,.lg .fr,.lg #sub,.lg .note{font-size:16px}.lg .cb span{font-size:15px}.lg nav button{font-size:14px}
+.lg .row b{font-size:18px}.lg .row small{font-size:16px}.lg .chip{font-size:17px}.lg .pc b{font-size:17px}.lg .pc small{font-size:15px}
+.lg .empty,.lg .dayc li,.lg .steps{font-size:18px}.lg .intro p{font-size:19px}.lg .who button small{font-size:15px}
+.lg .cat,.lg .tag,.lg .days{font-size:15px}.lg .btn{font-size:17px}.lg .cr{font-size:14px}.lg #me{font-size:16px}
+@media(max-height:700px){.lg .art h2.t{font-size:26px}.lg .hook{font-size:18px}}
 </style>
 </head>
 <body>
 <div class="app">
   <header>
-    <div class="ht"><h1>Vienna to do</h1><div class="score" title="Na tua lista"><svg viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg><span id="kept">0</span></div></div>
+    <div class="ht"><h1>Vienna to do</h1><div class="opts"><div class="lang" role="group" aria-label="Língua / Language"><button data-lang="pt">PT</button><button data-lang="en">EN</button></div><button class="aa" aria-label="Texto maior / Larger text" aria-pressed="false">Aa</button></div></div>
     <p id="sub">43 sítios para escolher.</p>
   </header>
   <div class="prog"><i id="bar"></i></div>
@@ -238,16 +260,16 @@ nav em{top:0;left:calc(50% + 10px)}
     <section class="view on" id="v-deck">
       <div id="deck"></div>
       <div class="ctrl">
-        <div class="cb"><button class="rb big2" id="no" aria-label="Passo"></button><span>Passo</span></div>
-        <div class="cb"><button class="rb" id="undo" aria-label="Desfazer"></button><span>Voltar</span></div>
-        <div class="cb"><button class="rb big2" id="yes" aria-label="Quero"></button><span>Quero</span></div>
+        <div class="cb"><button class="rb big2" id="no" aria-label="Passo" data-en-aria="Skip"></button><span data-en="Skip">Passo</span></div>
+        <div class="cb"><button class="rb" id="undo" aria-label="Desfazer" data-en-aria="Undo"></button><span data-en="Undo">Voltar</span></div>
+        <div class="cb"><button class="rb big2" id="yes" aria-label="Quero" data-en-aria="Keep"></button><span data-en="Keep">Quero</span></div>
       </div>
     </section>
     <section class="view" id="v-map">
       <div class="chips" id="chips"></div>
       <div class="mapbox">
         <svg id="map" xmlns="http://www.w3.org/2000/svg"></svg>
-        <div class="zoom"><button id="zOld">Centro</button><button id="zAll">Tudo</button></div>
+        <div class="zoom"><button id="zOld" data-en="Old town">Centro</button><button id="zAll" data-en="All">Tudo</button></div>
         <div class="sheet" id="sheet"></div>
       </div>
     </section>
@@ -255,22 +277,24 @@ nav em{top:0;left:calc(50% + 10px)}
     <section class="view" id="v-group"></section>
   </main>
   <nav>
-    <button class="on" data-v="deck"><svg class="i" viewBox="0 0 24 24"><rect x="6" y="3" width="13" height="17" rx="2.5"/><path d="M3.5 7v11a3 3 0 0 0 3 3h9"/></svg>Escolher</button>
-    <button data-v="map"><svg class="i" viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Mapa</button>
-    <button data-v="list"><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg>A minha lista<em id="badge" hidden>0</em></button>
-    <button data-v="group"><svg class="i" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.6"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15.5 14.5c3 0 5.5 2 5.5 5"/></svg>Juntos</button>
+    <button class="on" data-v="deck"><svg class="i" viewBox="0 0 24 24"><rect x="6" y="3" width="13" height="17" rx="2.5"/><path d="M3.5 7v11a3 3 0 0 0 3 3h9"/></svg><span data-en="Swipe">Escolher</span></button>
+    <button data-v="map"><svg class="i" viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg><span data-en="Map">Mapa</span></button>
+    <button data-v="list"><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg><span data-en="My list">A minha lista</span><em id="badge" hidden>0</em></button>
+    <button data-v="group"><svg class="i" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.6"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15.5 14.5c3 0 5.5 2 5.5 5"/></svg><span data-en="Together">Juntos</span></button>
   </nav>
 </div>
 <div class="toast" id="toast"></div>
-<div class="intro" id="intro"><div class="in">
+<div class="intro" id="intro"><div class="opts introopts"><div class="lang" role="group" aria-label="Língua / Language"><button data-lang="pt">PT</button><button data-lang="en">EN</button></div><button class="aa" aria-label="Texto maior / Larger text" aria-pressed="false">Aa</button></div><div class="in">
   <div class="ic" id="introIc"></div>
   <h2>Vienna to do</h2>
-  <p>43 sítios para dezembro: mercados de Natal com ponche, cafés históricos, palácios, miradouros e passeios.</p>
-  <ol class="steps"><li>Escolhe o teu nome.</li><li>Desliza para a <b>direita</b> no que queres fazer, para a <b>esquerda</b> no que dispensas.</li><li>Em <b>Juntos</b>, vejam o que os três escolheram e planeiem os dias.</li></ol>
+  <p data-en="43 places for December: Christmas markets with hot punch, grand coffee houses, palaces, viewpoints and walks.">43 sítios para dezembro: mercados de Natal com ponche, cafés históricos, palácios, miradouros e passeios.</p>
+  <ol class="steps" data-en="<li>Pick your name.</li><li>Swipe <b>right</b> on what you’d love to do, <b>left</b> on what you’d skip.</li><li>In <b>Together</b>, see what all three picked and plan the days.</li>"><li>Escolhe o teu nome.</li><li>Desliza para a <b>direita</b> no que queres fazer, para a <b>esquerda</b> no que dispensas.</li><li>Em <b>Juntos</b>, vejam o que os três escolheram e planeiem os dias.</li></ol>
   <div class="who" id="who"></div>
 </div></div>
 <script>
 {
+let lang=(()=>{try{return JSON.parse(localStorage.getItem('vienna-lang')||'"pt"')}catch(e){return'pt'}})();
+const L=(pt,en)=>lang==='en'?en:pt;
 const I={
 tree:'<path d="M12 2.5 16.5 8h-2.7l3.7 4.6h-2.8L19 18H5l4.3-5.4H6.5L10.2 8H7.5z"/><path d="M12 18v3.5"/>',
 mug:'<path d="M5 10h11v6a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4z"/><path d="M16 11.5h1.5a2.3 2.3 0 0 1 0 4.6H16M8.5 3c-1 1.5 1 2.5 0 4.5M12.5 3c-1 1.5 1 2.5 0 4.5"/>',
@@ -295,19 +319,19 @@ plus:'<path d="M12 5v14M5 12h14"/>'
 };
 const ico=(n,c='i')=>`<svg class="${c}" viewBox="0 0 24 24" aria-hidden="true">${I[n]}</svg>`;
 const CATS={
-market:{l:'Mercado de Natal',c:'#1f6e50',i:'tree'},
-coffee:{l:'Café',c:'#7b4a2b',i:'coffee'},
-food:{l:'Comer',c:'#c4432e',i:'food'},
-wine:{l:'Taberna',c:'#8e1b3e',i:'wine'},
-museum:{l:'Museu',c:'#38508f',i:'museum'},
-music:{l:'Música',c:'#6a3fa0',i:'music'},
-sight:{l:'Monumento',c:'#a86f1f',i:'spire'},
-view:{l:'Miradouro',c:'#2b7a9c',i:'view'},
-walk:{l:'Passeio',c:'#4c8a3a',i:'walk'},
-shop:{l:'Feira da ladra',c:'#a0507a',i:'tagi'},
-trad:{l:'Tradição',c:'#8a5527',i:'horse'}
+market:{get l(){return L('Mercado de Natal','Christmas market')},c:'#1f6e50',i:'tree'},
+coffee:{get l(){return L('Café','Coffee house')},c:'#7b4a2b',i:'coffee'},
+food:{get l(){return L('Comer','Eat')},c:'#c4432e',i:'food'},
+wine:{get l(){return L('Taberna','Wine tavern')},c:'#8e1b3e',i:'wine'},
+museum:{get l(){return L('Museu','Museum')},c:'#38508f',i:'museum'},
+music:{get l(){return L('Música','Music')},c:'#6a3fa0',i:'music'},
+sight:{get l(){return L('Monumento','Landmark')},c:'#a86f1f',i:'spire'},
+view:{get l(){return L('Miradouro','Viewpoint')},c:'#2b7a9c',i:'view'},
+walk:{get l(){return L('Passeio','Walk')},c:'#4c8a3a',i:'walk'},
+shop:{get l(){return L('Feira da ladra','Flea market')},c:'#a0507a',i:'tagi'},
+trad:{get l(){return L('Tradição','Tradition')},c:'#8a5527',i:'horse'}
 };
-const TI={Ponche:'mug','Pista de gelo':'skate','Grátis':'tagi','Depois de escurecer':'clock','À noite':'clock','Reservar antes':'clock'};
+const TI={Punch:'mug','Ice rink':'skate',Free:'tagi','After dark':'clock',Evening:'clock','Book ahead':'clock',Ponche:'mug','Pista de gelo':'skate','Grátis':'tagi','Depois de escurecer':'clock','À noite':'clock','Reservar antes':'clock'};
 // name, lat, lon, cat, hook, tags, Google Maps search, description
 const RAW=[
 ["Stephansdom + aldeia de Natal",48.20841,16.37347,"sight","O coração gótico da cidade, com um telhado de azulejos para ver lá de cima.",["Ponche","Vista do telhado"],"Stephansdom","A catedral gótica de Viena, mesmo no centro da cidade. Sobe as escadas da Torre Sul para ver os telhados, ou apanha o elevador da Torre Norte para ver de perto o enorme sino Pummerin e o telhado de azulejos coloridos. Há uma pequena aldeia de Natal na praça à volta."],
@@ -354,21 +378,66 @@ const RAW=[
 ["Café Demel",48.20860,16.36722,"coffee","A antiga pastelaria da corte. Vê os pasteleiros a trabalhar.",["Kaiserschmarrn","Bolos"],"Demel Kohlmarkt","A antiga confeitaria da corte imperial, no Kohlmarkt. Balcão de bolos lindíssimo, e dá para ver os pasteleiros a trabalhar através de um vidro. Prova a Annatorte ou o Kaiserschmarrn."],
 ["Zentralfriedhof",48.15112,16.43844,"sight","Beethoven, Schubert e Strauss descansam aqui.",["Elétrico 71","Portão 2"],"Zentralfriedhof Wien","Cemitério enorme, com ar de parque. As campas dos compositores (Beethoven, Schubert, Brahms, Strauss) ficam perto do Portão 2; o Falco também está cá. Com muita atmosfera no inverno. Elétrico 71 a partir do centro, cerca de 30 min."]
 ];
-const P=RAW.map((a,id)=>({id,n:a[0],lat:a[1],lon:a[2],c:a[3],h:a[4],t:a[5],q:a[6],d:a[7]}));
+const RAW_EN=[
+["Stephansdom + Christmas village",48.20841,16.37347,"sight","Gothic heart of the city, with a tiled roof you can climb up to.",["Punch","Rooftop view"],"Stephansdom","Vienna's Gothic cathedral and the dead centre of the city. Climb the South Tower stairs for a rooftop view, or take the lift up the North Tower to see the giant Pummerin bell and the patterned tile roof up close. Small Christmas village on the square around it."],
+["Haus der Musik",48.20387,16.37305,"music","Conduct the Vienna Philharmonic. Badly, if you like.",["Indoors","1.5–2 h"],"Haus der Musik","Interactive sound and music museum, really fun. Highlight: you conduct the Vienna Philharmonic on a screen with a baton. Conduct badly and the orchestra stops and complains. 1.5–2 h, perfect if it's cold."],
+["Figlmüller",48.20937,16.37463,"food","A Wiener Schnitzel bigger than the plate.",["Lunch","Book ahead"],"Figlmüller Wollzeile","The famous plate-sized Wiener Schnitzel, served with Viennese potato salad. Classic and touristy, but it delivers. Book ahead or expect a queue."],
+["Imperial Treasury",48.20674,16.36577,"museum","Crown jewels, and a “unicorn horn”.",["Indoors","About 1 h"],"Kaiserliche Schatzkammer Wien","Habsburg crown jewels: the 1,000-year-old crown of the Holy Roman Empire, imperial regalia, even a 'unicorn horn' (really a narwhal tusk). Compact, about 1 h, genuinely jaw-dropping."],
+["National Library State Hall",48.20631,16.36688,"museum","A baroque library straight out of Hogwarts.",["About €12","Closed Mon"],"Prunksaal Nationalbibliothek","One of the most beautiful baroque libraries in the world (1720s): walnut bookcases with ladders, statues, a huge ceiling fresco, giant Venetian globes. Feels like Hogwarts. ~45 min, about €12. Closed Mondays Oct–May, Thu until 21:00."],
+["Albertina",48.20470,16.36818,"museum","Habsburg state rooms, then Picasso to Bacon.",["Indoors","Opera view"],"Albertina Wien","Palace museum: walk through the Habsburg state rooms, then the exhibitions (now Picasso–Bacon, Franz West, Arnulf Rainer, Women Artists of the Albertina). Step out on the terrace for the view onto the Opera."],
+["Café Central",48.21043,16.36543,"coffee","Where Freud and Trotsky had their coffee.",["Melange + strudel","Queues"],"Café Central Wien","The grandest coffee house: vaulted ceilings, pianist, cake display. Freud and Trotsky were regulars. Order a Melange and Apfelstrudel. Queue at peak times."],
+["Vienna State Opera",48.20343,16.36920,"music","World-class opera, from the cheap standing room.",["Evening","Standing room"],"Wiener Staatsoper","One of the world's top opera houses. Cheapest way in: standing-room tickets, sold online or at the box office from 10:00 on the day of the show. Check the evening programme. No show you like? Do the ~40 min guided tour by day."],
+["Christkindlmarkt Rathausplatz",48.21057,16.35993,"market","The big one: punch, lights and an ice rink.",["Punch","Ice rink","After dark"],"Wiener Christkindlmarkt Rathausplatz","Biggest and most famous Christmas market, in front of the lit-up City Hall. Punch, food stalls, decorations, plus an ice rink in the park where you can rent skates. Daily 10–22 until 26 Dec (rink until 6 Jan). Go after dark."],
+["Belvedere Palace + Christmas market",48.19153,16.38091,"museum","Klimt’s “The Kiss”, with a market at the gate.",["Punch","Book a slot"],"Oberes Belvedere","Baroque palace with Klimt's 'The Kiss' and the biggest Klimt collection anywhere, plus Schiele. Book a time slot online. Christmas market in front of the palace, with the frozen pond and gardens behind."],
+["Karlskirche + Art Advent market",48.19856,16.37170,"market","The artsy, handmade market under a baroque dome.",["Punch","From 15:00"],"Karlskirche Wien","Huge baroque domed church. The Christmas market in front is the artsy one: handmade crafts, organic food, a straw-filled kids' area. Opens 15:00 on weekdays."],
+["Naschmarkt",48.19862,16.36365,"food","Graze your way down a mile of stalls.",["Lunch","Street food"],"Naschmarkt","Vienna's main food market: long rows of stalls with spices, cheese, olives, falafel, oysters and sit-down places. Graze your way through for lunch. The flea market next to it is Saturdays only."],
+["Café Sperl",48.19983,16.36113,"coffee","Billiards, worn velvet, hardly any tourists.",["Since 1880","Authentic"],"Café Sperl","Old-school coffee house from 1880, with billiard tables and worn velvet. Less touristy than Central, very authentic. 3 min from Naschmarkt."],
+["Kunsthistorisches Museum + Christmas village",48.20380,16.36179,"museum","Bruegel, mummies and a café under the dome.",["Punch","Indoors"],"Kunsthistorisches Museum Wien","The Habsburg art collection: Bruegel room, Egyptian halls, and the most beautiful museum café in town under the dome. The Christmas village is on Maria-Theresien-Platz outside. KHM is prepping building works in 2026, so check what's open."],
+["Spittelberg Christmas market",48.20283,16.35580,"market","The cosiest market, in lantern-lit lanes.",["Punch","Evening"],"Spittelberg Weihnachtsmarkt","The cosiest market: narrow Biedermeier lanes full of craft stalls and punch. Best in the evening. Right behind MuseumsQuartier."],
+["Plachutta",48.20752,16.37867,"food","The emperor’s boiled beef, in its copper pot.",["Dinner","Book ahead"],"Plachutta Wollzeile","Tafelspitz, the emperor's favourite: boiled beef served in its copper pot. Drink the broth first, then marrow on toast, then the beef with apple horseradish and chive sauce. Book ahead."],
+["Kahlenberg",48.27449,16.33674,"view","The whole city and the Danube, from 484 m up.",["Free","Clear morning"],"Kahlenberg Aussichtsterrasse","Vienna's 'house mountain' (484 m). Free panorama terrace over the whole city and the Danube. U4 to Heiligenstadt, then bus 38A (under 30 min). Go on a clear morning. Stefaniewarte tower: weekends only in winter."],
+["Leopoldsberg",48.27815,16.34648,"view","The best look straight down on the Danube bend.",["Bus 38A","Castle church"],"Leopoldsberg","Next hill along, last stop of the 38A. Small castle church and the best view straight down onto the Danube bend. Short walk or bus from Kahlenberg."],
+["Grinzing Heuriger",48.25696,16.33927,"wine","Lunch in a wine village, at a tavern pouring its own.",["Very Viennese","Winter hours"],"Grinzing Heuriger","Old wine village on the way back down. Eat at a Heuriger: a wine tavern serving its own wine with a cold-cuts and spreads buffet. Very Viennese. Many have reduced winter hours, so check before you go."],
+["Donauturm at sunset",48.24034,16.41005,"view","Sunset from 150 m, and Europe’s highest slide.",["Sunset","Book dinner"],"Donauturm","Tallest structure in Vienna: express lift to an open terrace at 150 m, a revolving café/restaurant above it, and Europe's highest slide on the outside. Open 10–22. Go for sunset to see the city light up. Restaurant needs a reservation."],
+["Prater Riesenrad + Wintermarkt",48.21670,16.39590,"sight","The 1897 Ferris wheel, with punch at its foot.",["Punch","After dark"],"Wiener Riesenrad","The 1897 Giant Ferris Wheel with its old wooden cabins (famous from 'The Third Man'), plus a winter market with punch at its foot. Nice last stop of the trip after dark."],
+["Schönbrunn Palace + Christmas market",48.18581,16.31276,"sight","The Habsburg summer palace, and one of the prettiest markets.",["Punch","Half a day"],"Schloss Schönbrunn","The Habsburg summer palace: state rooms tour, gardens, Gloriette hill view. One of the prettiest markets in front, open until 6 Jan. Half a day."],
+["Hundertwasserhaus",48.20775,16.39445,"sight","A wonky, colourful house with trees on the balconies.",["15 min","Outside only"],"Hundertwasserhaus","Colourful, wonky apartment block with uneven floors and trees growing out of balconies, right across the street. Outside only (people live there), 15 min. Hundertwasser Village shop here; Kunst Haus Wien museum nearby."],
+["Leopold Museum",48.20265,16.35914,"museum","The world’s biggest Schiele collection, plus Klimt.",["Indoors","MuseumsQuartier"],"Leopold Museum","World's biggest Egon Schiele collection, plus Klimt and Vienna 1900 design. Pairs well with Spittelberg next door."],
+["Wien Museum",48.19944,16.37296,"museum","Vienna from the Romans to Klimt, for free.",["Free","Quick stop"],"Wien Museum Karlsplatz","City history museum, renovated, and the permanent collection is free. From Roman Vienna to Klimt. Good quick stop at Karlsplatz."],
+["Café Hawelka",48.20793,16.36978,"coffee","Warm sweet buns in a dark, legendary café.",["Evening","Buchteln"],"Café Hawelka","Dark, artsy, cramped and legendary. Order the Buchteln (sweet yeast buns), served warm in the evening."],
+["Café Landtmann",48.21155,16.36152,"coffee","Freud’s favourite, beside the Burgtheater.",["Elegant","Near Rathaus"],"Café Landtmann","Elegant coffee house next to the Burgtheater, Freud's favourite. Good for a sit-down after the Rathausplatz market."],
+["Cobenzl",48.26342,16.32153,"view","A vineyard hill looking out over Vienna.",["Bus 38A","Vineyards"],"Cobenzl Wien","Vineyard hill with a view over Vienna, on the same 38A bus line as Kahlenberg."],
+["Donaukanal walk",48.21128,16.37855,"walk","Street art and riverside bars, by the old town.",["Free","Street art"],"","Canal arm of the Danube right by the old town. Walk along it for street art and riverside bars."],
+["Donauinsel",48.22762,16.40830,"walk","21 km of quiet island in the middle of the Danube.",["Free","Dry days"],"Donauinsel","21 km long island in the Danube. Nice walk if the weather's dry; quiet in winter. Close to the Donauturm."],
+["Naschmarkt flea market",48.19679,16.35858,"shop","Vintage, junk and treasures. Saturdays only.",["Saturdays","Go early"],"Flohmarkt Naschmarkt","Vienna's big flea market, Saturdays only from early morning. Vintage, junk, treasures."],
+["Fiaker ride",48.20416,16.36888,"trad","A horse carriage under the Christmas lights.",["Agree price first","Evening"],"","Horse carriage ride through the old town. Touristy but lovely with the Christmas lights. Carriages wait here, at Stephansplatz and Heldenplatz. Agree the price first."],
+["Café Sacher",48.20395,16.36984,"coffee","The original Sachertorte, in red velvet by the Opera.",["Sachertorte","Queues"],"Café Sacher Wien","Home of the original Sachertorte: chocolate cake with apricot jam, served with unsweetened whipped cream. Plush red-velvet café next to the Opera. Expect a queue."],
+["Kaisergruft",48.20571,16.37002,"sight","The Habsburgs, Sisi included, in ornate metal coffins.",["30–45 min","Indoors"],"Kaisergruft","Crypt of the Habsburgs: 150 emperors, empresses and archdukes in ornate metal coffins, including Sisi and Franz Joseph. Small, central, about 30–45 min. Dramatic and unlike anything else."],
+["Spanish Riding School",48.20764,16.36616,"trad","White Lipizzaner horses in a baroque riding hall.",["Book online","Morning training"],"Spanische Hofreitschule","White Lipizzaner horses in a baroque riding hall inside the Hofburg. The morning training sessions are cheaper and easier to get into than the full shows. Check the schedule and book online."],
+["Sisi Museum + Imperial Apartments",48.20770,16.36594,"museum","The rooms where Sisi and Franz Joseph really lived.",["About 1.5 h","Indoors"],"Sisi Museum","Inside the Hofburg: the rooms where Franz Joseph and Sisi lived, the silver collection and a museum on the real story of Empress Elisabeth. About 1.5 h, one ticket covers all three."],
+["Naturhistorisches Museum",48.20521,16.35985,"museum","Dinosaurs, meteorites and the Venus of Willendorf.",["Indoors","Rainy day"],"Naturhistorisches Museum Wien","Natural history museum, the twin of the KHM across the square. Dinosaur hall, meteorites, gems and the 30,000-year-old Venus of Willendorf. Great on a cold or rainy day."],
+["Am Hof Christmas market",48.21098,16.36770,"market","Antiques, crafts and punch on an ancient square.",["Punch","Until 23 Dec"],"Weihnachtsmarkt Am Hof","Old-town market on one of Vienna's oldest squares, quieter than Rathausplatz. Antiques, crafts, punch. Open until 23 Dec. 3 min walk to the Freyung market."],
+["Freyung Christmas market",48.21183,16.36533,"market","Old Viennese crafts, nativity figures and punch.",["Punch","Handmade"],"Altwiener Christkindlmarkt Freyung","Traditional 'Old Viennese' market on Freyung square: handmade decorations, nativity figures, glass and ceramics, punch. Cosy and less crowded. 3 min from Am Hof."],
+["Ankeruhr",48.21079,16.37367,"sight","A clock where historic figures parade at noon.",["Noon parade","Quick stop"],"Ankeruhr Wien","Art nouveau clock bridge on Hoher Markt, Vienna's oldest square. Each hour a historical figure glides across; at noon all 12 parade past with music. Quick fun stop near Stephansdom."],
+["Musikverein",48.20054,16.37236,"music","The Golden Hall of the New Year’s Concert.",["Evening","Standing places"],"Musikverein Wien","The famous Golden Hall, home of the Vienna Philharmonic and the New Year's Concert. A December concert here is magical. Check the programme; cheap standing places exist too."],
+["Café Demel",48.20860,16.36722,"coffee","The old court confectioner. Watch the pastry chefs work.",["Kaiserschmarrn","Cake counter"],"Demel Kohlmarkt","The former imperial court confectioner on Kohlmarkt. Gorgeous cake counter, and you can watch the pastry chefs at work through a glass window. Try the Annatorte or Kaiserschmarrn."],
+["Zentralfriedhof",48.15112,16.43844,"sight","Beethoven, Schubert and Strauss rest here.",["Tram 71","Gate 2"],"Zentralfriedhof Wien","Huge, park-like cemetery. The composers' graves (Beethoven, Schubert, Brahms, Strauss) are near Gate 2; Falco is buried here too. Atmospheric in winter. Tram 71 from the centre, about 30 min."]
+];
+const P=RAW.map((a,id)=>{const e=RAW_EN[id];return{id,lat:a[1],lon:a[2],c:a[3],q:a[6],get n(){return L(a[0],e[0])},get h(){return L(a[4],e[4])},get t(){return L(a[5],e[5])},get d(){return L(a[7],e[7])}}});
 const CR=[["C.Stadler/Bwag", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Wien_-_Stephansdom_(1).JPG"], ["Clemens PFEIFFER, A-1190 Wien", "Attribution", "https://commons.wikimedia.org/wiki/File:Haus-Der-Musik-Wien.jpg"], ["Brücke-Osteuropa", "CC0", "https://commons.wikimedia.org/wiki/File:Figlm%C3%BCller_Wollzeile_Wien.JPG"], ["Bede735c", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Imperial_Crown_Orb_and_Sceptre_of_Austria_(Imperial_Treasury).jpg"], ["Richard Hopkins", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:State_Hall_of_the_Austrian_National_Library_NightFall404_1.jpg"], ["C.Stadler/Bwag", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Wien_-_Albertina.JPG"], ["User:Florian Prischl", "Public domain", "https://commons.wikimedia.org/wiki/File:Palais_Ferstel.jpg"], ["Wiener Staatsoper GmbH", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Wiener_Staatsoper_Front.jpg"], ["Bybbisch94", "CC BY 4.0", "https://commons.wikimedia.org/wiki/File:20231222.Christkindlmarkt_in_Wien,_Rathausplatz.-026.jpg"], ["Diego Delso", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Palacio_Belvedere,_Viena,_Austria,_2020-02-01,_DD_93-95_HDR.jpg"], ["Dozor", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Karlskirche_Wien_Nacht.jpg"], ["C.Stadler/Bwag", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Wien_-_Naschmarkt.JPG"], ["Bahnfrend", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Sperl,_front,_2006.JPG"], ["Petar Milošević", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Cupola_of_Kunsthistorisches_Museum_Vienna.jpg"], ["Geolina163", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Spittelberg_Weihnachtsmarkt_2023_01.jpg"], ["RobertK", "CC BY-SA 2.5", "https://commons.wikimedia.org/wiki/File:Tafelspitz.jpg"], ["C.Stadler/Bwag", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:D%C3%B6bling_(Wien)_-_Kahlenberg_(2).JPG"], ["C.Stadler/Bwag", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:D%C3%B6bling_(Wien)_-_Leopoldsberg_(2).JPG"], ["Vindobohann", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Zum_guten_Grinzing_aussen.jpg"], ["QEDquid", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Donauturm_NW.jpg"], ["Thomas Ledl", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Wien_Riesenrad.jpg"], ["C.Stadler/Bwag", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Wien_-_Schloss_Sch%C3%B6nbrunn.JPG"], ["C.Stadler/Bwag", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Wien_-_Hundertwasserhaus_(03).JPG"], ["Gugerell", "CC0", "https://commons.wikimedia.org/wiki/File:Wien_07_Leopold_Museum_a.jpg"], ["Christine Koblitz", "CC0", "https://commons.wikimedia.org/wiki/File:Wien_Museum_Neu.jpg"], ["Priwo", "Public domain", "https://commons.wikimedia.org/wiki/File:Hawelka01.jpg"], ["Gryffindor", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Palais_Lieben-Auspitz_Vienna.jpg"], ["eugrus", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Wien_20150907_110234.jpg"], ["Herbert Ortner", "CC BY 3.0", "https://commons.wikimedia.org/wiki/File:Donaukanal_vom_Ringturm_sued.jpg"], ["C.Stadler/Bwag", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Wien_-_Donauinsel_mit_den_Donaubr%C3%BCcken.JPG"], ["Sandor Somkuti from Wien, Österreich", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Flohmarkt_(flea_market)_am_Naschmarkt_Wien_(54476971440).jpg"], ["böhringer friedrich", "CC BY-SA 2.5", "https://commons.wikimedia.org/wiki/File:AUSTRIA_Parlament_3.JPG"], ["David Monniaux", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Sachertorte_DSC03027.JPG"], ["Robert Heilinger", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Kapuzinerkirche_77198_in_A-1010_Wien.jpg"], ["Jebulon", "CC0", "https://commons.wikimedia.org/wiki/File:Spanische_Hofreitschule_Wien_Vienna_Winter_riding_manege_1.jpg"], ["בר", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Sisi_Museum_at_Hofburg.jpg"], ["C.Stadler/Bwag", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Wien_-_Naturhistorisches_Museum_(4).JPG"], ["Palickap", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Wien,_Am_Hof,_Weihnachtsmarkt.jpg"], ["Palickap", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Wien,_Freyung,_Altwiener_Christkindlmarkt_2019.jpg"], ["Admin1", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Ankeruhr_Hoher_Markt_Wien_1010.JPG"], ["C.Stadler/Bwag", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Wien_-_Haus_des_Wiener_Musikvereins_(1).JPG"], ["Johann Werfring", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Demel_aussen.jpg"], ["C.Stadler/Bwag", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Simmering_(Wien)_-_Luegerkirche_(1).JPG"]];
 const ph=p=>`photos/${p.id}.jpg`;
-const credit=p=>{const c=CR[p.id];return`<p class="cr">Foto: <a href="${esc(c[2])}" target="_blank" rel="noopener">${esc(c[0])}</a> · ${esc(c[1])}, Wikimedia Commons</p>`};
+const credit=p=>{const c=CR[p.id];return`<p class="cr">${L('Foto','Photo')}: <a href="${esc(c[2])}" target="_blank" rel="noopener">${esc(c[0])}</a> · ${esc(c[1])}, Wikimedia Commons</p>`};
 document.addEventListener('error',e=>{if(e.target.tagName==='IMG')e.target.remove()},true);
 const N=P.length,$=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const gmap=p=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.q?p.q+', Vienna':p.lat+','+p.lon);
 const dist=p=>{const R=6371,r=Math.PI/180,a=48.20841,b=16.37347;const x=(p.lon-b)*r*Math.cos((p.lat+a)/2*r),y=(p.lat-a)*r;return R*Math.hypot(x,y)};
-const distTxt=p=>{const k=dist(p);return k<.05?'Mesmo no centro':k<1?'A '+Math.round(k*1000/50)*50+' m do centro':'A '+k.toFixed(1).replace('.',',')+' km do centro'};
+const distTxt=p=>{const k=dist(p);return k<.05?L('Mesmo no centro','Right in the centre'):k<1?L('A '+Math.round(k*1000/50)*50+' m do centro',Math.round(k*1000/50)*50+' m from the centre'):L('A '+k.toFixed(1).replace('.',',')+' km do centro',k.toFixed(1)+' km from the centre')};
 
 const PEOPLE=[{id:'ines',n:'Inês',a:'a',c:'#f2a07b'},{id:'ana',n:'Ana',a:'a',c:'#8fd1b0'},{id:'miguel',n:'Miguel',a:'o',c:'#9db9f5'}];
 const PBY=Object.fromEntries(PEOPLE.map(x=>[x.id,x]));
-const DAYS=['Dia 1','Dia 2','Dia 3','Dia 4'];
-const andPT=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' e '+a[a.length-1];
+let DAYS=[];const mkDays=()=>DAYS=[1,2,3,4].map(i=>L('Dia ','Day ')+i);mkDays();
+const andPT=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+L(' e ',' and ')+a[a.length-1];
 const cap=t=>t.charAt(0).toUpperCase()+t.slice(1);
 const ls={get(k,d){try{const v=JSON.parse(localStorage.getItem(k)||'null');return v??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const stored=ls.get('vienna-me','');
@@ -382,7 +451,7 @@ const sbOn=!!(SB.url&&SB.key)&&!/[?&]local/.test(location.search);
 async function sb(path,opt={}){const r=await fetch(SB.url+'/rest/v1/'+path,{...opt,headers:{apikey:SB.key,Authorization:'Bearer '+SB.key,'Content-Type':'application/json',...(opt.headers||{})}});
   if(!r.ok){const e=new Error('http '+r.status);e.status=r.status;throw e}const t=await r.text();return t?JSON.parse(t):null}
 const upsert=(t,row)=>sb(t,{method:'POST',headers:{Prefer:'resolution=merge-duplicates,return=minimal'},body:JSON.stringify(row)});
-const writeErr=e=>{if(e&&(e.status===401||e.status===403)){canWrite=false}else netNote='Não deu para guardar agora, vou tentar de novo.';refresh()};
+const writeErr=e=>{if(e&&(e.status===401||e.status===403)){canWrite=false}else netNote=L('Não deu para guardar agora, vou tentar de novo.','Couldn’t save just now, will retry.');refresh()};
 async function push(){if(!live||!me||!canWrite)return;if(busy){dirty=true;return}busy=true;
   try{await upsert('picks',{person:me,dec,updated_at:new Date().toISOString()});netNote=''}catch(e){writeErr(e);dirty=true;setTimeout(()=>{if(dirty&&!busy){dirty=false;push()}},8000)}
   busy=false;if(dirty&&canWrite&&!netNote){dirty=false;push()}}
@@ -423,15 +492,15 @@ ${full?`<polyline points="${pts(GURT)}" fill="none" stroke="#d6c3ab" stroke-widt
 /* card */
 const tagHTML=p=>p.t.map(t=>`<span class="tag">${TI[t]?ico(TI[t]):''}${esc(t)}</span>`).join('');
 const mini=p=>{const[x,y]=proj(p.lat,p.lon);return`<svg viewBox="${x-26} ${y-24} 52 48" aria-hidden="true">${base(false)}<circle class="pulse" cx="${x}" cy="${y}" r="2.6" fill="${CATS[p.c].c}"/><circle cx="${x}" cy="${y}" r="2.6" fill="${CATS[p.c].c}" stroke="#fff" stroke-width="1"/></svg>`};
-const fr=p=>{const k=keepers(p.id).filter(x=>x.id!==me);return k.length?`<p class="fr">${ico('heart')}${cap(andPT(k.map(x=>x.a+' '+x.n)))} ${k.length>1?'também querem':'também quer'}</p>`:''};
+const fr=p=>{const k=keepers(p.id).filter(x=>x.id!==me);return k.length?`<p class="fr">${ico('heart')}${L(cap(andPT(k.map(x=>x.a+' '+x.n)))+(k.length>1?' também querem':' também quer'),andPT(k.map(x=>x.n))+(k.length>1?' want':' wants')+' to go too')}</p>`:''};
 const cardHTML=(p,d)=>{const C=CATS[p.c];return`<article class="card" data-id="${p.id}" style="--d:${d};--cc:${C.c};z-index:${10-d}">
 <div class="flip"><div class="face front">
  <div class="art"><img src="${ph(p)}" alt="${esc(p.n)}" draggable="false"><span class="cat">${ico(C.i)}${C.l}</span><div class="big">${ico(C.i,'')}</div><h2 class="t">${esc(p.n)}</h2></div>
- <div class="body"><p class="hook">${esc(p.h)}</p>${fr(p)}<p class="meta"><span>${distTxt(p)}</span><span class="more">Toca para saber mais</span></p></div>
+ <div class="body"><p class="hook">${esc(p.h)}</p>${fr(p)}<p class="meta"><span>${distTxt(p)}</span><span class="more">${L('Toca para saber mais','Tap for more')}</span></p></div>
 </div>
 <div class="face back"><span class="cat">${ico(C.i)}${C.l}</span><h2>${esc(p.n)}</h2><p class="d">${esc(p.d)}</p><div class="tags">${tagHTML(p)}</div>
- <div class="acts"><a class="btn" href="${gmap(p)}" target="_blank" rel="noopener">${ico('ext')}Google Maps</a><button class="btn alt" data-onmap="${p.id}">${ico('pin')}Ver no mapa</button></div>${credit(p)}</div></div>
-<b class="stamp yes">QUERO</b><b class="stamp no">PASSO</b></article>`};
+ <div class="acts"><a class="btn" href="${gmap(p)}" target="_blank" rel="noopener">${ico('ext')}Google Maps</a><button class="btn alt" data-onmap="${p.id}">${ico('pin')}${L('Ver no mapa','On the map')}</button></div>${credit(p)}</div></div>
+<b class="stamp yes">${L('QUERO','KEEP')}</b><b class="stamp no">${L('PASSO','SKIP')}</b></article>`};
 
 const deck=$('#deck');
 function sync(){
@@ -442,14 +511,14 @@ function sync(){
     if(!e){deck.insertAdjacentHTML('afterbegin',cardHTML(p,3));e=deck.firstElementChild;e.style.opacity=0;e.offsetWidth}
     e.style.setProperty('--d',i);e.style.zIndex=10-i;e.style.opacity=1;e.classList.toggle('top',i===0)});
   const dn=deck.querySelector('.done');if(dn)dn.remove();
-  if(!q.length)deck.insertAdjacentHTML('beforeend',`<div class="done"><svg class="i" viewBox="0 0 24 24" style="width:54px;height:54px;color:var(--gold)">${I.tree}</svg><h2>Já viste os ${N}!</h2><p>Escolheste ${kept().length} ${kept().length===1?'sítio':'sítios'}. Agora vê o que os outros escolheram e planeiem os dias.</p><button class="btn" style="background:var(--gold);color:var(--wine)" data-go="group">Ir para Juntos</button><button class="btn" style="background:#ffffff1f" data-go="list">Ver a minha lista</button></div>`);
+  if(!q.length)deck.insertAdjacentHTML('beforeend',`<div class="done"><svg class="i" viewBox="0 0 24 24" style="width:54px;height:54px;color:var(--gold)">${I.tree}</svg><h2>${L('Já viste os '+N+'!','All '+N+' done!')}</h2><p>${L('Escolheste '+kept().length+(kept().length===1?' sítio':' sítios')+'. Agora vê o que os outros escolheram e planeiem os dias.','You kept '+kept().length+(kept().length===1?' place':' places')+'. Now see what the others picked and plan the days.')}</p><button class="btn" style="background:var(--gold);color:var(--wine)" data-go="group">${L('Ir para Juntos','Go to Together')}</button><button class="btn" style="background:#ffffff1f" data-go="list">${L('Ver a minha lista','See my list')}</button></div>`);
   stats();bindTop();
 }
 function stats(){
   const k=kept().length,d=Object.keys(dec).length;
-  $('#kept').textContent=k;$('#bar').style.width=d/N*100+'%';
+  $('#bar').style.width=d/N*100+'%';
   const b=$('#badge');b.hidden=!k;b.textContent=k;
-  $('#sub').innerHTML=`<button id="me" aria-label="Mudar de pessoa">${me?av(PBY[me]):''}${me?PBY[me].n:'Só a espreitar'} <span aria-hidden="true">▾</span></button><span>`+(d<N?`Faltam ${N-d} de ${N}`:`Viste os ${N}`)+'</span>';
+  $('#sub').innerHTML=`<button id="me" aria-label="${L('Mudar de pessoa','Switch person')}">${me?av(PBY[me]):''}${me?PBY[me].n:L('Só a espreitar','Just looking')} <span aria-hidden="true">▾</span></button><span>`+(d<N?L(`Faltam ${N-d} de ${N}`,`${N-d} of ${N} left`):L(`Viste os ${N}`,`All ${N} seen`))+'</span>';
   $('#me').onclick=openIntro;
   $('#undo').disabled=!hist.length;
   ['yes','no'].forEach(x=>$('#'+x).disabled=d>=N);
@@ -478,7 +547,7 @@ function decide(v,el){
   el.style.transform=`translate(${s*130}vw,-40px) rotate(${s*28}deg)`;el.style.opacity=.6;
   setTimeout(()=>el.remove(),500);
   dec[id]=v;hist.push(id);save();sync();
-  if(v==='y')toast(['Boa!','Para a lista','Bela escolha','Siga!'][hist.length%4]);
+  if(v==='y')toast(L(['Boa!','Para a lista','Bela escolha','Siga!'],['Nice!','On the list','Good pick','Yes please'])[hist.length%4]);
 }
 function undo(){
   const id=hist.pop();if(id===undefined)return;const v=dec[id];delete dec[id];save();sync();
@@ -512,8 +581,8 @@ document.addEventListener('click',e=>{
 /* map */
 const svg=$('#map');
 const mk=P.map(p=>{const[x,y]=proj(p.lat,p.lon),C=CATS[p.c];return`<g class="mk" data-id="${p.id}" data-x="${x}" data-y="${y}"><circle class="ring" r="20" fill="none" stroke="${'#f2b84b'}" stroke-width="4"/><circle class="base" r="15" fill="${C.c}" stroke="#fff" stroke-width="2.5"/><g transform="translate(-9.5 -9.5) scale(.79)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${I[C.i]}</g></g>`}).join('');
-const LB=[["Danúbio",48.250,16.386,-52],["Centro",48.2185,16.3655,0],["Prater",48.2005,16.4205,-52],["Bosque de Viena",48.282,16.305,0],["Schönbrunn",48.1725,16.3125,0],["Donaukanal",48.2335,16.3585,-82]];
-const lbs=LB.map(([t,la,lo,r])=>{const[x,y]=proj(la,lo);return`<g class="lb" data-x="${x}" data-y="${y}" data-r="${r}"><text text-anchor="middle" font-family="Fraunces,serif" font-style="italic" font-size="12" fill="#8a6f5c">${t}</text></g>`}).join('');
+const LB=[[["Danúbio","Danube"],48.250,16.386,-52],[["Centro","Old town"],48.2185,16.3655,0],[["Prater","Prater"],48.2005,16.4205,-52],[["Bosque de Viena","Vienna Woods"],48.282,16.305,0],[["Schönbrunn","Schönbrunn"],48.1725,16.3125,0],[["Donaukanal","Donaukanal"],48.2335,16.3585,-82]];
+const lbs=LB.map(([t,la,lo,r])=>{const[x,y]=proj(la,lo);return`<g class="lb" data-x="${x}" data-y="${y}" data-r="${r}"><text text-anchor="middle" font-family="Fraunces,serif" font-style="italic" font-size="12" fill="#6f5646">${L(t[0],t[1])}</text></g>`}).join('');
 svg.innerHTML=base(true)+lbs+`<g id="mks">${mk}</g>`;
 const ALL={x:10,y:2,w:98,h:146},OLD={x:42,y:76,w:22,h:17};
 let vb={x:0,y:0,w:0,h:0};
@@ -528,7 +597,7 @@ function paintMarkers(){svg.querySelectorAll('.mk').forEach(g=>{const p=P[+g.dat
   g.classList.toggle('hide',!(filt==='all'||(filt==='kept'?d==='y':filt==='group'?keepers(p.id).length>=2:/^d[1-9]$/.test(filt)?plan[p.id]===+filt[1]:p.c===filt)))});
   const ks=svg.querySelector('#mks');[...ks.querySelectorAll('.mk.y')].forEach(g=>ks.appendChild(g));}
 const cats=Object.keys(CATS).filter(k=>P.some(p=>p.c===k));
-function chips(){$('#chips').innerHTML=[['all','Tudo',''],['kept','A minha lista','#f2b84b'],['group','2 ou mais','#f2a07b'],...DAYS.map((d,i)=>['d'+(i+1),d,'#fff'])].map(([k,l,c])=>`<button class="chip${filt===k?' on':''}" data-f="${k}" style="--cc:${c||'#fff'}">${c?'<i></i>':''}${l}</button>`).join('')}
+function chips(){$('#chips').innerHTML=[['all',L('Tudo','All'),''],['kept',L('A minha lista','My list'),'#f2b84b'],['group',L('2 ou mais','2+ of you'),'#f2a07b'],...DAYS.map((d,i)=>['d'+(i+1),d,'#fff'])].map(([k,l,c])=>`<button class="chip${filt===k?' on':''}" data-f="${k}" style="--cc:${c||'#fff'}">${c?'<i></i>':''}${l}</button>`).join('')}
 chips();
 $('#chips').onclick=e=>{const b=e.target.closest('[data-f]');if(!b)return;filt=b.dataset.f;chips();paintMarkers()};
 $('#zAll').onclick=()=>fit(ALL);$('#zOld').onclick=()=>fit(OLD);
@@ -548,8 +617,8 @@ const sheet=$('#sheet');
 function openSheet(p){const C=CATS[p.c],d=dec[p.id];
   svg.querySelectorAll('.mk').forEach(g=>g.classList.toggle('sel',+g.dataset.id===p.id));
   sheet.style.setProperty('--cc',C.c);
-  sheet.innerHTML=`<img class="ph" src="${ph(p)}" alt="${esc(p.n)}"><button class="x" aria-label="Fechar" style="background:#fffd">${ico('x')}</button><span class="tag">${ico(C.i)}${C.l}</span><h3>${esc(p.n)}</h3><p>${esc(p.d)}</p>${keepers(p.id).length?`<p style="display:flex;align-items:center;gap:8px"><span class="avs">${keepers(p.id).map(av).join('')}</span>${andPT(keepers(p.id).map(x=>x.n))} ${keepers(p.id).length>1?'querem':'quer'} ir</p>`:''}
-  <div class="seg"><button class="btn${d==='y'?' on':''}" data-set="y">${ico('heart')}${d==='y'?'Na minha lista':'Quero'}</button><button class="btn alt" data-set="n">${d==='n'?'Passei':'Passo'}</button><a class="btn alt" href="${gmap(p)}" target="_blank" rel="noopener">${ico('ext')}Maps</a></div>${credit(p)}`;
+  sheet.innerHTML=`<img class="ph" src="${ph(p)}" alt="${esc(p.n)}"><button class="x" aria-label="${L('Fechar','Close')}" style="background:#fffd">${ico('x')}</button><span class="tag">${ico(C.i)}${C.l}</span><h3>${esc(p.n)}</h3><p>${esc(p.d)}</p>${keepers(p.id).length?`<p style="display:flex;align-items:center;gap:8px"><span class="avs">${keepers(p.id).map(av).join('')}</span>${andPT(keepers(p.id).map(x=>x.n))} ${keepers(p.id).length>1?L('querem ir','want to go'):L('quer ir','wants to go')}</p>`:''}
+  <div class="seg"><button class="btn${d==='y'?' on':''}" data-set="y">${ico('heart')}${d==='y'?L('Na minha lista','On my list'):L('Quero','Keep')}</button><button class="btn alt" data-set="n">${d==='n'?L('Passei','Skipped'):L('Passo','Skip')}</button><a class="btn alt" href="${gmap(p)}" target="_blank" rel="noopener">${ico('ext')}Maps</a></div>${credit(p)}`;
   sheet.classList.add('open');
   sheet.querySelector('.x').onclick=closeSheet;
   sheet.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>{setDec(p.id,b.dataset.set);paintMarkers();openSheet(p)});
@@ -561,57 +630,73 @@ function setDec(id,v){if(!(id in dec))hist.push(id);dec[id]=v;save();
 
 /* list */
 function row(p,act){const C=CATS[p.c];return`<div class="row" style="--cc:${C.c}"><span class="dot"><img src="${ph(p)}" alt="">${ico(C.i)}</span><div class="grow"><b>${esc(p.n)}</b><small>${C.l} · ${distTxt(p)}</small></div>
- <button data-onmap="${p.id}" aria-label="Mostrar no mapa">${ico('pin')}</button>${act==='add'?`<button data-add="${p.id}" aria-label="Quero">${ico('plus')}</button>`:`<a href="${gmap(p)}" target="_blank" rel="noopener" aria-label="Abrir no Google Maps">${ico('ext')}</a>`}</div>`}
+ <button data-onmap="${p.id}" aria-label="${L('Mostrar no mapa','Show on map')}">${ico('pin')}</button>${act==='add'?`<button data-add="${p.id}" aria-label="${L('Quero','Keep')}">${ico('plus')}</button>`:`<a href="${gmap(p)}" target="_blank" rel="noopener" aria-label="${L('Abrir no Google Maps','Open in Google Maps')}">${ico('ext')}</a>`}</div>`}
 function renderList(){
   const k=kept(),s=P.filter(p=>dec[p.id]==='n'),left=N-Object.keys(dec).length,L=$('#v-list');
-  L.innerHTML=`<h2>${me?'A tua lista, '+PBY[me].n:'A minha lista'}</h2>
-  ${k.length?`<div class="tools"><button class="btn" id="copy">Copiar lista</button><button class="btn" data-go="map">Ver no mapa</button></div>${k.map(p=>row(p)).join('')}`:`<p class="empty">Ainda não tens nada aqui. Desliza um cartão para a direita, ou toca no coração.</p>`}
-  ${left?`<p class="empty" style="margin-top:14px">${left===1?'Falta 1 sítio':'Faltam '+left+' sítios'} por ver. <button class="btn" style="margin-top:10px;background:var(--gold);color:var(--wine)" data-go="deck">Continuar</button></p>`:''}
-  ${s.length?`<h2 style="margin-top:22px;font-size:19px">Passados (${s.length})</h2><div class="skipped">${s.map(p=>row(p,'add')).join('')}</div>`:''}
-  ${Object.keys(dec).length?`<p style="text-align:center;margin-top:20px"><button class="btn" style="background:transparent;border:1px solid #ffffff40" id="reset">Recomeçar do zero</button></p>`:''}`;
-  L.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>{setDec(+b.dataset.add,'y');renderList();toast('De volta à lista')});
-  const c=$('#copy');if(c)c.onclick=async()=>{const t=`Vienna to do${me?' · '+PBY[me].n:''}\n\n`+k.map(p=>`• ${p.n} — ${gmap(p)}`).join('\n');try{await navigator.clipboard.writeText(t);toast('Lista copiada')}catch(_){toast('Não foi possível copiar')}};
-  const r=$('#reset');if(r)r.onclick=()=>{if(r.dataset.sure){dec={};hist=[];save();deck.innerHTML='';sync();show('deck')}else{r.dataset.sure=1;r.textContent='Toca outra vez para apagar tudo'}};
+  L.innerHTML=`<h2>${me?L('A tua lista, ','Your list, ')+PBY[me].n:L('A minha lista','My list')}</h2>
+  ${k.length?`<div class="tools"><button class="btn" id="copy">${L('Copiar lista','Copy list')}</button><button class="btn" data-go="map">${L('Ver no mapa','See on map')}</button></div>${k.map(p=>row(p)).join('')}`:`<p class="empty">${L('Ainda não tens nada aqui. Desliza um cartão para a direita, ou toca no coração.','Nothing here yet. Swipe a card right, or tap the heart.')}</p>`}
+  ${left?`<p class="empty" style="margin-top:14px">${L((left===1?'Falta 1 sítio':'Faltam '+left+' sítios')+' por ver.',left+(left===1?' place':' places')+' still to see.')} <button class="btn" style="margin-top:10px;background:var(--gold);color:var(--wine)" data-go="deck">${L('Continuar','Keep going')}</button></p>`:''}
+  ${s.length?`<h2 style="margin-top:22px;font-size:19px">${L('Passados','Skipped')} (${s.length})</h2><div class="skipped">${s.map(p=>row(p,'add')).join('')}</div>`:''}
+  ${Object.keys(dec).length?`<p style="text-align:center;margin-top:20px"><button class="btn" style="background:transparent;border:1px solid #ffffff40" id="reset">${L('Recomeçar do zero','Start over')}</button></p>`:''}`;
+  L.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>{setDec(+b.dataset.add,'y');renderList();toast(L('De volta à lista','Back on the list'))});
+  const c=$('#copy');if(c)c.onclick=async()=>{const t=`Vienna to do${me?' · '+PBY[me].n:''}\n\n`+k.map(p=>`• ${p.n} — ${gmap(p)}`).join('\n');try{await navigator.clipboard.writeText(t);toast(L('Lista copiada','List copied'))}catch(_){toast(L('Não foi possível copiar','Copy not allowed here'))}};
+  const r=$('#reset');if(r)r.onclick=()=>{if(r.dataset.sure){dec={};hist=[];save();deck.innerHTML='';sync();show('deck')}else{r.dataset.sure=1;r.textContent=L('Toca outra vez para apagar tudo','Tap again to clear everything')}};
 }
 /* together */
 function route(items){const rest=[...items],o=rest.length?[rest.shift()]:[];while(rest.length){const l=o[o.length-1];rest.sort((a,b)=>Math.hypot(a.lat-l.lat,a.lon-l.lon)-Math.hypot(b.lat-l.lat,b.lon-l.lon));o.push(rest.shift())}return o}
 function routeUrl(o){if(o.length===1)return gmap(o[0]);const c=p=>p.lat+','+p.lon;return'https://www.google.com/maps/dir/?api=1&travelmode=walking&origin='+c(o[0])+'&destination='+c(o[o.length-1])+(o.length>2?'&waypoints='+encodeURIComponent(o.slice(1,-1).map(c).join('|')):'')}
-function grow(p){const C=CATS[p.c],k=keepers(p.id);return`<div class="row" style="--cc:${C.c}"><span class="dot"><img src="${ph(p)}" alt="">${ico(C.i)}</span><div class="grow"><div class="gt"><b>${esc(p.n)}</b><span class="avs">${k.map(av).join('')}</span></div><div class="days"><span class="dl">Dia</span>${DAYS.map((d,i)=>`<button class="dchip${plan[p.id]===i+1?' on':''}" data-day="${p.id}:${i+1}" aria-label="${d}">${i+1}</button>`).join('')}</div></div><button data-onmap="${p.id}" aria-label="Mostrar no mapa">${ico('pin')}</button></div>`}
+function grow(p){const C=CATS[p.c],k=keepers(p.id);return`<div class="row" style="--cc:${C.c}"><span class="dot"><img src="${ph(p)}" alt="">${ico(C.i)}</span><div class="grow"><div class="gt"><b>${esc(p.n)}</b><span class="avs">${k.map(av).join('')}</span></div><div class="days"><span class="dl">${L('Dia','Day')}</span>${DAYS.map((d,i)=>`<button class="dchip${plan[p.id]===i+1?' on':''}" data-day="${p.id}:${i+1}" aria-label="${d}">${i+1}</button>`).join('')}</div></div><button data-onmap="${p.id}" aria-label="${L('Mostrar no mapa','Show on map')}">${ico('pin')}</button></div>`}
 const enc=id=>{const d=all[id]||{};return'VIE-'+id+'-'+P.map(p=>d[p.id]==='y'?'1':d[p.id]==='n'?'0':'.').join('')};
 function renderGroup(){
   const G=$('#v-group');if(!G.classList.contains('on'))return;
-  const ppl=PEOPLE.map(x=>{const v=Object.values(all[x.id]||{});return`<div class="pc">${av(x)}<b>${x.n}${x.id===me?' (tu)':''}</b><small>${v.filter(z=>z==='y').length} na lista<br>${v.length} de ${N} vistos</small></div>`}).join('');
+  const ppl=PEOPLE.map(x=>{const v=Object.values(all[x.id]||{});return`<div class="pc">${av(x)}<b>${x.n}${x.id===me?L(' (tu)',' (you)'):''}</b><small>${v.filter(z=>z==='y').length} ${L('na lista','kept')}<br>${v.length} ${L('de','of')} ${N} ${L('vistos','seen')}</small></div>`}).join('');
   const by=[3,2,1].map(n=>[n,P.filter(p=>keepers(p.id).length===n)]);
-  const T={3:'Os três querem',2:'Dois querem',1:'Só um quer'};
-  const days=DAYS.map((d,i)=>{const o=route(P.filter(p=>plan[p.id]===i+1));return o.length?`<div class="dayc"><h3>${d}<a href="${routeUrl(o)}" target="_blank" rel="noopener">Percurso a pé ↗</a></h3><ol>${o.map(p=>`<li>${esc(p.n)}</li>`).join('')}</ol></div>`:''}).join('');
-  const status=live?(canWrite?'Ao vivo: tudo o que escolhem aparece aqui para os três.':'Dá para ver o grupo, mas não para guardar aqui. Usem os códigos abaixo.'):'Sem ligação neste aparelho. Usem os códigos abaixo no grupo.';
-  G.innerHTML=`<h2>Juntos</h2><p class="note">${status}${netNote?' '+netNote:''}</p><div class="ppl">${ppl}</div>
-  <h3 class="gh">O plano</h3>${days||'<p class="empty">Toca no número do dia ao lado de um sítio (em baixo) para o pôr nesse dia. Cada dia ganha um percurso a pé.</p>'}
+  const T={3:L('Os três querem','All three of you'),2:L('Dois querem','Two of you'),1:L('Só um quer','Just one of you')};
+  const days=DAYS.map((d,i)=>{const o=route(P.filter(p=>plan[p.id]===i+1));return o.length?`<div class="dayc"><h3>${d}<a href="${routeUrl(o)}" target="_blank" rel="noopener">${L('Percurso a pé','Walking route')} ↗</a></h3><ol>${o.map(p=>`<li>${esc(p.n)}</li>`).join('')}</ol></div>`:''}).join('');
+  const status=live?(canWrite?L('Ao vivo: tudo o que escolhem aparece aqui para os três.','Live: picks and the day plan update for all three of you.'):L('Dá para ver o grupo, mas não para guardar aqui. Usem os códigos abaixo.','You can see the group but can’t save here. Use the codes below.')):L('Sem ligação neste aparelho. Usem os códigos abaixo no grupo.','Not connected on this device. Use the codes below in your group chat.');
+  G.innerHTML=`<h2>${L('Juntos','Together')}</h2><p class="note">${status}${netNote?' '+netNote:''}</p><div class="ppl">${ppl}</div>
+  <h3 class="gh">${L('O plano','The plan')}</h3>${days||'<p class="empty">'+L('Toca no número do dia ao lado de um sítio (em baixo) para o pôr nesse dia. Cada dia ganha um percurso a pé.','Tap a day number next to a place (below) to put it on that day. Each day gets a walking route.')+'</p>'}
   ${by.map(([n,a])=>a.length?`<h3 class="gh">${T[n]} (${a.length})</h3>${a.map(grow).join('')}`:'').join('')}
-  ${by.every(([n,a])=>!a.length)?'<p class="empty" style="margin-top:14px">Ainda ninguém escolheu nada. Toca a deslizar!</p>':''}
-  ${(!live||!canWrite)?`<h3 class="gh">Códigos</h3><p class="note">Copia o teu código para o grupo. Cola aqui os códigos dos outros para veres as escolhas deles.</p>${me?'<div class="tools"><button class="btn" id="cpcode">Copiar o meu código</button></div>':''}<input class="codebox" id="paste" placeholder="Cola aqui um código" autocomplete="off"><div class="tools" style="margin-top:8px"><button class="btn" id="addcode">Adicionar</button></div>`:''}`;
+  ${by.every(([n,a])=>!a.length)?'<p class="empty" style="margin-top:14px">'+L('Ainda ninguém escolheu nada. Toca a deslizar!','Nobody has picked anything yet. Go swipe!')+'</p>':''}
+  ${(!live||!canWrite)?`<h3 class="gh">${L('Códigos','Pick codes')}</h3><p class="note">${L('Copia o teu código para o grupo. Cola aqui os códigos dos outros para veres as escolhas deles.','Copy your code into the group chat. Paste the others’ codes here to see their picks.')}</p>${me?`<div class="tools"><button class="btn" id="cpcode">${L('Copiar o meu código','Copy my code')}</button></div>`:''}<input class="codebox" id="paste" placeholder="${L('Cola aqui um código','Paste a code')}" autocomplete="off"><div class="tools" style="margin-top:8px"><button class="btn" id="addcode">${L('Adicionar','Add')}</button></div>`:''}`;
 }
 const chain={};
 function setDay(id,day){if(plan[id]===day)day=0;if(day)plan[id]=day;else delete plan[id];ls.set('vienna-plan',plan);renderGroup();
   if(live&&canWrite){pend++;chain[id]=(chain[id]||Promise.resolve()).then(()=>upsert('plan',{place_id:id,day,by_person:me||'organiser',updated_at:new Date().toISOString()})).catch(writeErr).finally(()=>pend--)}}
 $('#v-group').addEventListener('click',async e=>{
   const d=e.target.closest('[data-day]');if(d){const[id,day]=d.dataset.day.split(':').map(Number);setDay(id,day);return}
-  if(e.target.closest('#cpcode')){try{await navigator.clipboard.writeText(enc(me));toast('Código copiado')}catch(_){toast('Não foi possível copiar')}}
-  if(e.target.closest('#addcode')){const m=$('#paste').value.trim().match(/VIE-(ines|ana|miguel)-([01.]+)/);if(!m){toast('Esse código não parece certo');return}
-    if(m[1]===me){toast('Esse é o teu código');return}
-    const o={};[...m[2]].forEach((c,i)=>{if(P[i]&&c!=='.')o[i]=c==='1'?'y':'n'});all[m[1]]=o;ls.set('vienna-all',all);toast('Escolhas de '+PBY[m[1]].n+' adicionadas');renderGroup()}
+  if(e.target.closest('#cpcode')){try{await navigator.clipboard.writeText(enc(me));toast(L('Código copiado','Code copied'))}catch(_){toast(L('Não foi possível copiar','Copy not allowed here'))}}
+  if(e.target.closest('#addcode')){const m=$('#paste').value.trim().match(/VIE-(ines|ana|miguel)-([01.]+)/);if(!m){toast(L('Esse código não parece certo','That code doesn’t look right'));return}
+    if(m[1]===me){toast(L('Esse é o teu código','That’s your own code'));return}
+    const o={};[...m[2]].forEach((c,i)=>{if(P[i]&&c!=='.')o[i]=c==='1'?'y':'n'});all[m[1]]=o;ls.set('vienna-all',all);toast(L('Escolhas de '+PBY[m[1]].n+' adicionadas',PBY[m[1]].n+' added'));renderGroup()}
+});
+/* language + text size */
+document.documentElement.classList.toggle('lg',ls.get('vienna-lg',false));
+function applyLang(){
+  document.documentElement.lang=L('pt-PT','en');
+  document.querySelectorAll('[data-en]').forEach(e=>{if(e.dataset.pt===undefined)e.dataset.pt=e.innerHTML;e.innerHTML=lang==='en'?e.dataset.en:e.dataset.pt});
+  document.querySelectorAll('[data-en-aria]').forEach(e=>{if(e.dataset.ptAria===undefined)e.dataset.ptAria=e.getAttribute('aria-label');e.setAttribute('aria-label',lang==='en'?e.dataset.enAria:e.dataset.ptAria)});
+  document.querySelectorAll('[data-lang]').forEach(b=>{b.classList.toggle('on',b.dataset.lang===lang);b.setAttribute('aria-pressed',b.dataset.lang===lang)});
+  const lg=document.documentElement.classList.contains('lg');document.querySelectorAll('.aa').forEach(b=>{b.classList.toggle('on',lg);b.setAttribute('aria-pressed',lg)});
+  svg.querySelectorAll('.lb text').forEach((t,i)=>t.textContent=L(LB[i][0][0],LB[i][0][1]));
+  mkDays();chips();
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-lang]');
+  if(b&&b.dataset.lang!==lang){lang=b.dataset.lang;ls.set('vienna-lang',lang);applyLang();closeSheet();deck.innerHTML='';sync();refresh();if($('#v-list').classList.contains('on'))renderList()}
+  if(e.target.closest('.aa')){const on=!document.documentElement.classList.contains('lg');document.documentElement.classList.toggle('lg',on);ls.set('vienna-lg',on);applyLang();if(vb.w)applyVB();toast(on?L('Texto maior','Larger text'):L('Texto normal','Normal text'))}
 });
 /* welcome */
 const intro=$('#intro');
 $('#introIc').innerHTML=ico('tree')+ico('mug')+ico('coffee')+ico('view');
-function renderWho(){$('#who').innerHTML=PEOPLE.map(x=>{const v=Object.values(all[x.id]||{});return`<button data-who="${x.id}"><span style="display:flex;align-items:center;gap:12px">${av(x)}${x.n}</span><small>${v.length?`${v.filter(z=>z==='y').length} na lista · ${v.length} de ${N}`:'Começar →'}</small></button>`}).join('')+'<button data-who="" class="watch">Só espreitar<small>Ver o grupo →</small></button>'}
+function renderWho(){$('#who').innerHTML=PEOPLE.map(x=>{const v=Object.values(all[x.id]||{});return`<button data-who="${x.id}"><span style="display:flex;align-items:center;gap:12px">${av(x)}${x.n}</span><small>${v.length?L(`${v.filter(z=>z==='y').length} na lista · ${v.length} de ${N}`,`${v.filter(z=>z==='y').length} kept · ${v.length} of ${N}`):L('Começar →','Start →')}</small></button>`}).join('')+`<button data-who="" class="watch">${L('Só espreitar','Just looking')}<small>${L('Ver o grupo →','See the group →')}</small></button>`}
 function openIntro(){renderWho();intro.classList.remove('off')}
 function refresh(){if($('#v-group').classList.contains('on'))renderGroup();if($('#v-map').classList.contains('on'))paintMarkers();if(!intro.classList.contains('off'))renderWho()}
 $('#who').onclick=e=>{const b=e.target.closest('[data-who]');if(!b)return;const id=b.dataset.who;
   me=PBY[id]?id:'';watching=!me;ls.set('vienna-me',me||'_watch');
   dec=me?{...(all[me]||{})}:{};hist=me?ls.get('vienna-hist-'+me,[]):[];
   deck.innerHTML='';closeSheet();sync();intro.classList.add('off');show(me?'deck':'group');if(sbOn){first=true;poll()}
-  if(me&&!Object.keys(dec).length)toast('Olá, '+PBY[me].n+'!')};
+  if(me&&!Object.keys(dec).length)toast(L('Olá, ','Hi ')+PBY[me].n+'!')};
 if(me||watching)intro.classList.add('off');else openIntro();
 /* shared picks: Supabase REST, polled */
 let first=true,polling=false;
@@ -625,11 +710,11 @@ async function poll(){
       const changed=JSON.stringify(m)!==JSON.stringify(rd);dec=m;all[me]={...dec};deck.innerHTML='';sync();if(changed)push()}}
     if(!pend){const np={};for(const r of pl||[]){if(P[r.place_id]&&r.day>0&&r.day<=DAYS.length)np[r.place_id]=r.day}plan=np;ls.set('vienna-plan',plan)}
     ls.set('vienna-all',all);
-  }catch(e){if(!live)netNote='';else netNote='Sem ligação de momento. A mostrar as últimas escolhas.'}
+  }catch(e){if(!live)netNote='';else netNote=L('Sem ligação de momento. A mostrar as últimas escolhas.','Offline right now, showing the last picks.')}
   polling=false;refresh();
 }
 if(sbOn){poll();setInterval(()=>{if(!document.hidden)poll()},6000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)poll()})}
-sync();
+applyLang();sync();
 }
 </script>
 </body>
