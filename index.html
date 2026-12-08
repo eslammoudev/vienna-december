@@ -250,6 +250,28 @@ html.lg body{font-size:19px}
 .lg .empty,.lg .dayc li,.lg .steps{font-size:18px}.lg .intro p{font-size:19px}.lg .who button small{font-size:15px}
 .lg .cat,.lg .tag,.lg .days{font-size:15px}.lg .btn{font-size:17px}.lg .cr{font-size:14px}.lg #me{font-size:16px}
 @media(max-height:700px){.lg .art h2.t{font-size:26px}.lg .hook{font-size:18px}}
+
+/* ---- bigger card, no scrolling on the back ---- */
+header{padding:8px 16px 0}
+h1{font-size:24px}
+#sub{margin-top:6px}
+.prog{margin:8px 16px 0;height:4px}
+#deck{margin:10px 12px 0}
+.card{inset:0 0 14px;transform:translateY(calc(var(--d)*7px)) scale(calc(1 - var(--d)*.03))}
+.ctrl{padding:6px 0 6px;gap:26px}
+.rb.big2{width:60px;height:60px}
+#undo{width:46px;height:46px;margin-top:7px}
+.cb{gap:3px}
+.back{padding:16px 18px 12px;overflow:hidden;touch-action:none;border-top-width:6px;display:flex;flex-direction:column}
+.back .cat{align-self:flex-start;margin-bottom:8px}
+.back h2{font-size:24px;margin:0 0 6px}
+.back p.d{margin:0 0 10px;line-height:1.5}
+.back .acts{margin-top:auto;padding-top:6px;flex-wrap:nowrap;gap:8px}
+.back .acts .btn{flex:1;min-height:46px;padding:0 10px;white-space:nowrap}
+.back .cr{margin:8px 0 0;font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lg .back h2{font-size:26px}.lg .back .cr{font-size:12px}
+@media(max-height:700px){.rb.big2{width:54px;height:54px}#undo{width:42px;height:42px;margin-top:6px}.cb span{font-size:12px}.back h2{font-size:21px}}
+.back.tight .cat,.back.tight .cr{display:none}.back.tight h2{font-size:20px}.back.tight .acts .btn{min-height:42px}
 </style>
 </head>
 <body>
@@ -501,8 +523,8 @@ const cardHTML=(p,d)=>{const C=CATS[p.c];return`<article class="card" data-id="$
  <div class="art"><img src="${ph(p)}" alt="${esc(p.n)}" draggable="false"><span class="cat">${ico(C.i)}${C.l}</span><div class="big">${ico(C.i,'')}</div><h2 class="t">${esc(p.n)}</h2></div>
  <div class="body"><p class="hook">${esc(p.h)}</p>${fr(p)}<p class="meta"><span>${distTxt(p)}</span><span class="more">${L('Toca para saber mais','Tap for more')}</span></p></div>
 </div>
-<div class="face back"><span class="cat">${ico(C.i)}${C.l}</span><h2>${esc(p.n)}</h2><p class="d">${esc(p.d)}</p><div class="tags">${tagHTML(p)}</div>
- <div class="acts"><a class="btn" href="${gmap(p)}" target="_blank" rel="noopener">${ico('ext')}Google Maps</a><button class="btn alt" data-onmap="${p.id}">${ico('pin')}${L('Ver no mapa','On the map')}</button><button class="btn alt" data-unflip>${ico('undo')}${L('Voltar à foto','Back to photo')}</button></div>${credit(p)}</div></div>
+<div class="face back"><span class="cat">${ico(C.i)}${C.l}</span><h2>${esc(p.n)}</h2><p class="d">${esc(p.d)}</p>
+ <div class="acts"><a class="btn" href="${gmap(p)}" target="_blank" rel="noopener">${ico('ext')}Google Maps</a><button class="btn alt" data-onmap="${p.id}">${ico('pin')}${L('Ver no mapa','On the map')}</button></div>${credit(p)}</div></div>
 <b class="stamp yes">${L('QUERO','KEEP')}</b><b class="stamp no">${L('PASSO','SKIP')}</b></article>`};
 
 const deck=$('#deck');
@@ -515,8 +537,11 @@ function sync(){
     e.style.setProperty('--d',i);e.style.zIndex=10-i;e.style.opacity=1;e.classList.toggle('top',i===0)});
   const dn=deck.querySelector('.done');if(dn)dn.remove();
   if(!q.length)deck.insertAdjacentHTML('beforeend',`<div class="done"><svg class="i" viewBox="0 0 24 24" style="width:54px;height:54px;color:var(--gold)">${I.tree}</svg><h2>${L('Já viste os '+N+'!','All '+N+' done!')}</h2><p>${L('Escolheste '+kept().length+(kept().length===1?' sítio':' sítios')+'. Agora vê o que os outros escolheram e planeiem os dias.','You kept '+kept().length+(kept().length===1?' place':' places')+'. Now see what the others picked and plan the days.')}</p><button class="btn" style="background:var(--gold);color:var(--wine)" data-go="group">${L('Ir para Juntos','Go to Together')}</button><button class="btn" style="background:#ffffff1f" data-go="list">${L('Ver a minha lista','See my list')}</button></div>`);
-  stats();bindTop();
+  stats();bindTop();fitAll();
 }
+function fitBack(card){const b=card.querySelector('.back'),d=b&&b.querySelector('p.d');if(!d||!b.clientHeight)return;b.classList.remove('tight');d.style.fontSize='';let fs=parseFloat(getComputedStyle(d).fontSize);const over=()=>b.scrollHeight>b.clientHeight+1;while(over()&&fs>14){fs-=.5;d.style.fontSize=fs+'px'}if(over())b.classList.add('tight');while(over()&&fs>12){fs-=.5;d.style.fontSize=fs+'px'}}
+const fitAll=()=>deck.querySelectorAll('.card:not(.gone)').forEach(fitBack);
+addEventListener('resize',()=>fitAll());document.fonts&&document.fonts.ready.then(()=>fitAll());
 function stats(){
   const k=kept().length,d=Object.keys(dec).length;
   $('#bar').style.width=d/N*100+'%';
@@ -572,6 +597,7 @@ function show(v){
   document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+v));
   document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));
   if(v==='map'){paintMarkers();if(!vb.w)fit(ALL);else applyVB()}
+  if(v==='deck')fitAll();
   if(v==='list')renderList();
   if(v==='group')renderGroup();
 }
@@ -688,7 +714,7 @@ function applyLang(){
 document.addEventListener('click',e=>{
   const b=e.target.closest('[data-lang]');
   if(b&&b.dataset.lang!==lang){lang=b.dataset.lang;ls.set('vienna-lang',lang);applyLang();closeSheet();deck.innerHTML='';sync();refresh();if($('#v-list').classList.contains('on'))renderList()}
-  if(e.target.closest('.aa')){const on=!document.documentElement.classList.contains('lg');document.documentElement.classList.toggle('lg',on);ls.set('vienna-lg',on);applyLang();if(vb.w)applyVB();toast(on?L('Texto maior','Larger text'):L('Texto normal','Normal text'))}
+  if(e.target.closest('.aa')){const on=!document.documentElement.classList.contains('lg');document.documentElement.classList.toggle('lg',on);ls.set('vienna-lg',on);applyLang();if(vb.w)applyVB();fitAll();toast(on?L('Texto maior','Larger text'):L('Texto normal','Normal text'))}
 });
 /* welcome */
 const intro=$('#intro');
