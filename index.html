@@ -307,10 +307,10 @@ let all=ls.get('vienna-all',{}),plan=ls.get('vienna-plan',{});
 let dec=me?{...(all[me]||{})}:{},hist=me?ls.get('vienna-hist-'+me,[]):[];
 let live=false,canWrite=true,netNote='',pend=0;
 let busy=false,dirty=false;
-const SB={url:'',key:''};
+const SB={url:'https://coxjmyqbfvbqgonhcezz.supabase.co',key:'sb_publishable_7BT7cc9fKmvow8OBGAxHkw_zWBEdFA5'};
 const sbOn=!!(SB.url&&SB.key);
 async function sb(path,opt={}){const r=await fetch(SB.url+'/rest/v1/'+path,{...opt,headers:{apikey:SB.key,Authorization:'Bearer '+SB.key,'Content-Type':'application/json',...(opt.headers||{})}});
-  if(!r.ok){const e=new Error('http '+r.status);e.status=r.status;throw e}return r.status===204||r.status===201?null:r.json()}
+  if(!r.ok){const e=new Error('http '+r.status);e.status=r.status;throw e}const t=await r.text();return t?JSON.parse(t):null}
 const upsert=(t,row)=>sb(t,{method:'POST',headers:{Prefer:'resolution=merge-duplicates,return=minimal'},body:JSON.stringify(row)});
 const writeErr=e=>{if(e&&(e.status===401||e.status===403)){canWrite=false}else netNote='Couldn’t save just now, will retry.';refresh()};
 async function push(){if(!live||!me||!canWrite)return;if(busy){dirty=true;return}busy=true;
