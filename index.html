@@ -34,11 +34,14 @@ main{flex:1;position:relative;min-height:0}
 svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
 /* deck */
 #deck{flex:1;position:relative;margin:14px 18px 0;min-height:0}
-.card{position:absolute;inset:0 0 28px;transform:translateY(calc(var(--d)*13px)) scale(calc(1 - var(--d)*.05));transition:transform .4s cubic-bezier(.2,.8,.2,1),opacity .4s;touch-action:none;perspective:1400px;user-select:none;-webkit-user-select:none;cursor:grab}
+.card{position:absolute;inset:0 0 28px;transform:translateY(calc(var(--d)*13px)) scale(calc(1 - var(--d)*.05));transition:transform .4s cubic-bezier(.2,.8,.2,1),opacity .4s;touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab}
 .card:not(.top){pointer-events:none}
-.flip{position:absolute;inset:0;transition:transform .55s cubic-bezier(.3,.7,.2,1);transform-style:preserve-3d}
-.card.flipped .flip{transform:rotateY(180deg)}
-.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--paper);color:var(--ink);border-radius:26px;overflow:hidden;box-shadow:0 22px 44px #0006,0 1px 0 #fff inset;display:flex;flex-direction:column}
+.flip{position:absolute;inset:0}
+.front{transition:opacity .25s,visibility .25s}
+.card.flipped .front{opacity:0;visibility:hidden}
+.back{opacity:0;visibility:hidden;transform:scale(.97);transition:opacity .3s,transform .3s,visibility .3s}
+.card.flipped .back{opacity:1;visibility:visible;transform:none}
+.face{position:absolute;inset:0;background:var(--paper);color:var(--ink);border-radius:26px;overflow:hidden;box-shadow:0 22px 44px #0006,0 1px 0 #fff inset;display:flex;flex-direction:column}
 .art{position:relative;flex:1 1 55%;min-height:150px;background:radial-gradient(90% 70% at 30% 20%,color-mix(in srgb,var(--cc) 55%,#fff),var(--cc) 70%);overflow:hidden}
 .art>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;pointer-events:none;-webkit-user-drag:none}
 .art::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,#0003 0%,#0000 30%,#0000 70%,color-mix(in srgb,var(--cc) 45%,#0000) 100%)}
@@ -60,7 +63,7 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .tag{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:700;padding:4px 10px;border-radius:99px;background:color-mix(in srgb,var(--cc) 12%,#fff);color:color-mix(in srgb,var(--cc) 80%,#000)}
 .tag svg{width:15px;height:15px}
 .meta{margin:10px 0 0;font-size:13px;color:var(--mute);display:flex;justify-content:space-between;gap:8px}
-.back{transform:rotateY(180deg);padding:22px 22px 18px;overflow:auto;touch-action:pan-y;border-top:10px solid var(--cc)}
+.back{padding:22px 22px 18px;overflow:auto;touch-action:pan-y;border-top:10px solid var(--cc)}
 .back .cat{position:static;display:inline-flex;background:color-mix(in srgb,var(--cc) 12%,#fff);margin-bottom:12px}
 .back p.d{font-size:16px;line-height:1.55;margin:10px 0 14px}
 .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:14px}
@@ -261,7 +264,7 @@ html.lg body{font-size:19px}
       <div id="deck"></div>
       <div class="ctrl">
         <div class="cb"><button class="rb big2" id="no" aria-label="Passo" data-en-aria="Skip"></button><span data-en="Skip">Passo</span></div>
-        <div class="cb"><button class="rb" id="undo" aria-label="Desfazer" data-en-aria="Undo"></button><span data-en="Undo">Voltar</span></div>
+        <div class="cb"><button class="rb" id="undo" aria-label="Desfazer" data-en-aria="Undo"></button><span data-en="Undo">Desfazer</span></div>
         <div class="cb"><button class="rb big2" id="yes" aria-label="Quero" data-en-aria="Keep"></button><span data-en="Keep">Quero</span></div>
       </div>
     </section>
@@ -499,7 +502,7 @@ const cardHTML=(p,d)=>{const C=CATS[p.c];return`<article class="card" data-id="$
  <div class="body"><p class="hook">${esc(p.h)}</p>${fr(p)}<p class="meta"><span>${distTxt(p)}</span><span class="more">${L('Toca para saber mais','Tap for more')}</span></p></div>
 </div>
 <div class="face back"><span class="cat">${ico(C.i)}${C.l}</span><h2>${esc(p.n)}</h2><p class="d">${esc(p.d)}</p><div class="tags">${tagHTML(p)}</div>
- <div class="acts"><a class="btn" href="${gmap(p)}" target="_blank" rel="noopener">${ico('ext')}Google Maps</a><button class="btn alt" data-onmap="${p.id}">${ico('pin')}${L('Ver no mapa','On the map')}</button></div>${credit(p)}</div></div>
+ <div class="acts"><a class="btn" href="${gmap(p)}" target="_blank" rel="noopener">${ico('ext')}Google Maps</a><button class="btn alt" data-onmap="${p.id}">${ico('pin')}${L('Ver no mapa','On the map')}</button><button class="btn alt" data-unflip>${ico('undo')}${L('Voltar à foto','Back to photo')}</button></div>${credit(p)}</div></div>
 <b class="stamp yes">${L('QUERO','KEEP')}</b><b class="stamp no">${L('PASSO','SKIP')}</b></article>`};
 
 const deck=$('#deck');
@@ -575,6 +578,7 @@ function show(v){
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.v));
 document.addEventListener('click',e=>{
   const g=e.target.closest('[data-go]');if(g)show(g.dataset.go);
+  const u=e.target.closest('[data-unflip]');if(u)u.closest('.card')?.classList.remove('flipped');
   const m=e.target.closest('[data-onmap]');if(m){const p=P[+m.dataset.onmap];show('map');focusOn(p)}
 });
 
@@ -632,13 +636,13 @@ function setDec(id,v){if(!(id in dec))hist.push(id);dec[id]=v;save();
 function row(p,act){const C=CATS[p.c];return`<div class="row" style="--cc:${C.c}"><span class="dot"><img src="${ph(p)}" alt="">${ico(C.i)}</span><div class="grow"><b>${esc(p.n)}</b><small>${C.l} · ${distTxt(p)}</small></div>
  <button data-onmap="${p.id}" aria-label="${L('Mostrar no mapa','Show on map')}">${ico('pin')}</button>${act==='add'?`<button data-add="${p.id}" aria-label="${L('Quero','Keep')}">${ico('plus')}</button>`:`<a href="${gmap(p)}" target="_blank" rel="noopener" aria-label="${L('Abrir no Google Maps','Open in Google Maps')}">${ico('ext')}</a>`}</div>`}
 function renderList(){
-  const k=kept(),s=P.filter(p=>dec[p.id]==='n'),left=N-Object.keys(dec).length,L=$('#v-list');
-  L.innerHTML=`<h2>${me?L('A tua lista, ','Your list, ')+PBY[me].n:L('A minha lista','My list')}</h2>
+  const k=kept(),s=P.filter(p=>dec[p.id]==='n'),left=N-Object.keys(dec).length,LV=$('#v-list');
+  LV.innerHTML=`<h2>${me?L('A tua lista, ','Your list, ')+PBY[me].n:L('A minha lista','My list')}</h2>
   ${k.length?`<div class="tools"><button class="btn" id="copy">${L('Copiar lista','Copy list')}</button><button class="btn" data-go="map">${L('Ver no mapa','See on map')}</button></div>${k.map(p=>row(p)).join('')}`:`<p class="empty">${L('Ainda não tens nada aqui. Desliza um cartão para a direita, ou toca no coração.','Nothing here yet. Swipe a card right, or tap the heart.')}</p>`}
   ${left?`<p class="empty" style="margin-top:14px">${L((left===1?'Falta 1 sítio':'Faltam '+left+' sítios')+' por ver.',left+(left===1?' place':' places')+' still to see.')} <button class="btn" style="margin-top:10px;background:var(--gold);color:var(--wine)" data-go="deck">${L('Continuar','Keep going')}</button></p>`:''}
   ${s.length?`<h2 style="margin-top:22px;font-size:19px">${L('Passados','Skipped')} (${s.length})</h2><div class="skipped">${s.map(p=>row(p,'add')).join('')}</div>`:''}
   ${Object.keys(dec).length?`<p style="text-align:center;margin-top:20px"><button class="btn" style="background:transparent;border:1px solid #ffffff40" id="reset">${L('Recomeçar do zero','Start over')}</button></p>`:''}`;
-  L.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>{setDec(+b.dataset.add,'y');renderList();toast(L('De volta à lista','Back on the list'))});
+  LV.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>{setDec(+b.dataset.add,'y');renderList();toast(L('De volta à lista','Back on the list'))});
   const c=$('#copy');if(c)c.onclick=async()=>{const t=`Vienna to do${me?' · '+PBY[me].n:''}\n\n`+k.map(p=>`• ${p.n} — ${gmap(p)}`).join('\n');try{await navigator.clipboard.writeText(t);toast(L('Lista copiada','List copied'))}catch(_){toast(L('Não foi possível copiar','Copy not allowed here'))}};
   const r=$('#reset');if(r)r.onclick=()=>{if(r.dataset.sure){dec={};hist=[];save();deck.innerHTML='';sync();show('deck')}else{r.dataset.sure=1;r.textContent=L('Toca outra vez para apagar tudo','Tap again to clear everything')}};
 }
